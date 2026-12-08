@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "extrahearts",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "extrahearts_heart": {
+      "textures": "textures/items/heart"
+    }
+  }
+}

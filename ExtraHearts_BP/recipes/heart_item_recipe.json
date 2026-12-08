@@ -1,0 +1,24 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "extrahearts:heart_item_recipe" },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "GNG",
+      "NAN",
+      "GNG"
+    ],
+    "key": {
+      "G": { "item": "minecraft:gold_ingot" },
+      "N": { "item": "minecraft:gold_nugget" },
+      "A": { "item": "minecraft:apple" }
+    },
+    "unlock": [
+      { "item": "minecraft:gold_ingot" }
+    ],
+    "result": {
+      "item": "extrahearts:heart_item",
+      "count": 1
+    }
+  }
+}
